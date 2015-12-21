@@ -311,3 +311,7 @@ MyClass::~MyClass()
 
 //Private Methods
 ```
+
+# Licensing
+
+All .h and .cpp files should start with a license notification
