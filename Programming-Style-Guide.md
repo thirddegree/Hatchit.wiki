@@ -1,9 +1,20 @@
 This is a very general overview and subject to change. If you have questions, contact ![Arsen](amt3824@g.rit.edu).
 
-# Object Oriented
+# C++ Specific 
+
+## Object Oriented
 This is C++ not C so you will probably be writing or modifying classes. 
 If you know a Class would never have any methods or be subject to inheritance a struct is fine. 
 Typedefs are frowned upon unless it aids in portability.
+
+## C++ 11
+It's not the 90s anymore and we prefer it that way. If there is a C++11 semantic that you want to use, feel free so long as it doesn't screw up VS2013 support.
+
+## nullptr over NULL
+The only exception to this is with OpenGL function calls that can accept NULL. In that case we prefer to pass 0 rather than NULL due to some platforms that enjoy throwing warnings.
+
+## No warnings please
+Try to avoid committing any code that produces warnings to the master branch. If a warning occurs during build please fix it; it's usually trivial and helps keep the build stable.
 
 # Blocks
 Use trailing braces when defining blocks.
@@ -111,6 +122,15 @@ enum MyEnum
 {
     FIRST_VALUE,
     SECOND_VALUE
+};
+```
+
+## However Enum Classes are capitalized like classes
+```C++
+enum class MyEnumClass: char
+{
+    high = 'h',
+    low = 'l'
 };
 ```
 
