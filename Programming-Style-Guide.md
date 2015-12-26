@@ -16,6 +16,17 @@ The only exception to this is with OpenGL function calls that can accept NULL. I
 ## No warnings please
 Try to avoid committing any code that produces warnings to the master branch. If a warning occurs during build please fix it; it's usually trivial and helps keep the build stable.
 
+## Virtual Functions
+Please prefix all virtual functions with <b>V</b>
+
+```C++
+class IFoo
+{
+public:
+    virtual void VTest() = 0;
+};
+```
+
 # Blocks
 Use trailing braces when defining blocks.
 
