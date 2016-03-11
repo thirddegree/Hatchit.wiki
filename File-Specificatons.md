@@ -65,9 +65,6 @@
             "Name": "...",
             "Type": "..."
         }
-    ],
-    "Textures": [
-        "Path to texture?"
-    ]    
+    ],   
 }
 ```
