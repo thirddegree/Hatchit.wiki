@@ -63,7 +63,8 @@
     "ShaderVariables": [
         {
             "Name": "...",
-            "Type": "..."
+            "Type": "...",
+            "Value": "..."
         }
     ]
 }
