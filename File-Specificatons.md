@@ -19,7 +19,7 @@
 }
 ```
 
-## Render Target
+## Render Texture
 ```
 {
     "GUID": "",
