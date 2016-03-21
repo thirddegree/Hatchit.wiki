@@ -11,12 +11,16 @@
             // Basically, it has to match the order of the shaders
             {
                  "TextureGUID": "{00000000-0000-0000-0000-000000000000}",
-            }
+            },
+            ...
         ]
     },
     "Output": {
         "RenderTextures": [
-            // List of render texture GUIDs
+            {
+                 "TextureGUID": "{00000000-0000-0000-0000-000000000000}",
+            },
+            ...
         ]
     }
 }
