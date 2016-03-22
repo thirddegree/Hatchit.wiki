@@ -10,7 +10,7 @@
             // i.e. color, normal, etc.
             // Basically, it has to match the order of the shaders
             {
-                 "TextureGUID": "{00000000-0000-0000-0000-000000000000}"
+                 "GUID": "{00000000-0000-0000-0000-000000000000}"
             },
             ...
         ]
@@ -18,7 +18,7 @@
     "Output": {
         "RenderTextures": [
             {
-                 "TextureGUID": "{00000000-0000-0000-0000-000000000000}"
+                 "GUID": "{00000000-0000-0000-0000-000000000000}"
             },
             ...
         ]
