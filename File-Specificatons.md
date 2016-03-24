@@ -5,22 +5,19 @@
 {
     "GUID": "{00000000-0000-0000-0000-000000000000}",
     "Input": {
+         // List of render texture GUIDs in a SPECIFIC order
+         // i.e. color, normal, etc.
+         // Basically, it has to match the order of the shaders
         "RenderTextures": [
-            // List of render texture GUIDs in a SPECIFIC order
-            // i.e. color, normal, etc.
-            // Basically, it has to match the order of the shaders
-            {
-                 "GUID": "{00000000-0000-0000-0000-000000000000}"
-            },
-            ...
+            "{00000000-0000-0000-0000-000000000000}",
+            "{00000000-0000-0000-0000-000000000000}",
+            "{00000000-0000-0000-0000-000000000000}"    
         ]
     },
     "Output": {
         "RenderTextures": [
-            {
-                 "GUID": "{00000000-0000-0000-0000-000000000000}"
-            },
-            ...
+             "{00000000-0000-0000-0000-000000000000}",
+             "{00000000-0000-0000-0000-000000000000}"
         ]
     }
 }
