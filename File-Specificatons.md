@@ -45,16 +45,16 @@
         }
     ],
     "RasterState": {
-        "PolygonMode": "...",             // Solid, Line
-        "CullMode": "...",                // None, Front, Back
+        "PolygonMode": "...",             // "Solid", "Line"
+        "CullMode": "...",                // "None", "Front", "Back"
         "FrontCounterClockwise": ...,     // True/False
-        "DepthClampEnable": ...,          // True/False
-        "
+        "DepthClampEnable": ...           // True/False
+        
     },
     "MultisampleState": {
         "SampleCount": ...,               // 1, 2, 4, 8, 16, 32, 64
         "MinSamples": ...,                // Float
-        "PerSampleShading": ...,          // True/False
+        "PerSampleShading": ...           // True/False
     }    
 }
 ```
