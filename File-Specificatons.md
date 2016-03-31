@@ -33,7 +33,7 @@
     "Shaders": {
         "spv": {
             "Vertex":"PATH",
-            "Fragment": "PATH"
+            "Fragment": "PATH",
             "Geometry":"PATH",
             "Tess_Control":"PATH",
             "Tess_Eval":"PATH",
@@ -41,7 +41,7 @@
         },
         "cso": {
             "Vertex":"PATH",
-            "Fragment": "PATH"
+            "Fragment": "PATH",
             "Geometry":"PATH",
             "Tess_Control":"PATH",
             "Tess_Eval":"PATH",
