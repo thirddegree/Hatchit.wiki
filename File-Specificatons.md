@@ -3,19 +3,17 @@
 ## Render Pass
 ```
 {
-    "GUID": "{00000000-0000-0000-0000-000000000000}",
-
      // List of render texture GUIDs in a SPECIFIC order
      // i.e. color, normal, etc.
      // Basically, it has to match the order of the shaders
     "Input": [
-        "{00000000-0000-0000-0000-000000000000}",
-        "{00000000-0000-0000-0000-000000000000}",
-        "{00000000-0000-0000-0000-000000000000}"    
+        "PATH",
+        "PATH",
+        "PATH"    
     ],
     "Output": [
-        "{00000000-0000-0000-0000-000000000000}",
-        "{00000000-0000-0000-0000-000000000000}"
+        "PATH",
+        "PATH"
     ]
 }
 ```
@@ -23,7 +21,6 @@
 ## Render Target
 ```
 {
-    "GUID": "{00000000-0000-0000-0000-000000000000}",
     "Width": ...,
     "Height": ...,
     "Format": "BGRA"
@@ -33,9 +30,12 @@
 ## Pipeline
 ```
 {
-    "GUID": "{00000000-0000-0000-0000-000000000000}",
-    "Shaders": {
-        "Vertex": "PATH",
+    "VKShaders": {
+        "Vertex":"PATH",
+        "Pixel": "PATH"
+    },
+    "DXShaders": {
+        "Vertex":"PATH",
         "Pixel": "PATH"
     },
     "ShaderVariables": [
@@ -64,13 +64,11 @@
 ## Material
 ```
 {
-    "GUID": "{00000000-0000-0000-0000-000000000000}",
-
     // This is the GUID of the parent pipeline
-    "Pipeline": "{00000000-0000-0000-0000-000000000000}",
+    "Pipeline": "PATH",
 
     // This is the GUID of the parent pipeline's render pass
-    "RenderPass": "{00000000-0000-0000-0000-000000000000}",
+    "RenderPass": "PATH",
 
     // This should be an array because that way binding order is preserved
     "ShaderVariables": [
