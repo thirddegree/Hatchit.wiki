@@ -30,13 +30,15 @@
 ## Pipeline
 ```
 {
-    "VKShaders": {
-        "Vertex":"PATH",
-        "Pixel": "PATH"
-    },
-    "DXShaders": {
-        "Vertex":"PATH",
-        "Pixel": "PATH"
+    "Shaders": {
+        "spv": {
+            "Vertex":"PATH",
+            "Pixel": "PATH"
+        },
+        "cso": {
+            "Vertex":"PATH",
+            "Pixel": "PATH"
+        },
     },
     "ShaderVariables": [
         {
