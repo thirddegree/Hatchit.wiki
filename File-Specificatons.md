@@ -38,7 +38,7 @@
         "cso": {
             "Vertex":"PATH",
             "Pixel": "PATH"
-        },
+        }
     },
     "ShaderVariables": [
         {
@@ -51,9 +51,9 @@
         "PolygonMode": "...",             // "Solid", "Line"
         "CullMode": "...",                // "None", "Front", "Back"
         "FrontCounterClockwise": ...,     // True/False
-        "DepthClampEnable": ...           // True/False
-        "DiscardEnable": ...              // True/False
-        "LineWidth": ...                  // Float
+        "DepthClampEnable": ...,          // True/False
+        "DiscardEnable": ...,             // True/False
+        "LineWidth": ...,                 // Float
     },
     "MultisampleState": {
         "SampleCount": ...,               // 1, 2, 4, 8, 16, 32, 64
