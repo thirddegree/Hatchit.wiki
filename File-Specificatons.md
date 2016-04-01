@@ -30,44 +30,40 @@
 ## Pipeline
 ```
 {
-    "Shaders": {
-        "spv": {
-            "Vertex":"PATH",
-            "Fragment": "PATH",
-            "Geometry":"PATH",
-            "Tess_Control":"PATH",
-            "Tess_Eval":"PATH",
-            "Compute":"PATH"
-        },
-        "cso": {
-            "Vertex":"PATH",
-            "Fragment": "PATH",
-            "Geometry":"PATH",
-            "Tess_Control":"PATH",
-            "Tess_Eval":"PATH",
-            "Compute":"PATH"
-        }
-    },
-    "ShaderVariables": [
-        {
-            "Name": "...",
-            "Type": "...",
-            "Value": "..."
-        }
-    ],
-    "RasterState": {
-        "PolygonMode": "...",             // "Solid", "Line"
-        "CullMode": "...",                // "None", "Front", "Back"
-        "FrontCounterClockwise": ...,     // True/False
-        "DepthClampEnable": ...,          // True/False
-        "DiscardEnable": ...,             // True/False
-        "LineWidth": ...,                 // Float
-    },
-    "MultisampleState": {
-        "SampleCount": ...,               // 1, 2, 4, 8, 16, 32, 64
-        "MinSamples": ...,                // Float
-        "PerSampleShading": ...           // True/False
-    }    
+	"Shaders": {
+		"spv": {
+			"Vertex": "raptor_VS.spv",
+			"Fragment": "raptor_FS.spv",
+			"Geometry": null,
+			"Tess_Control": null,
+			"Tess_Eval": null,
+			"Compute": null
+		},
+		"cso": {
+			"Vertex": null,
+			"Fragment": null,
+			"Geometry": null,
+			"Tess_Control": null,
+			"Tess_Eval": null,
+			"Compute": null
+		}
+	},
+	"ShaderVariables": [
+
+	],
+	"RasterState": {
+		"PolygonMode": "Solid",
+		"CullMode": "Back",
+		"FrontCounterClockwise": true,
+		"DepthClampEnable": true,
+		"DiscardEnable": false,
+		"LineWidth": 1.0
+	},
+	"MultisampleState": {
+		"SampleCount": 1,
+		"MinSamples": 1.0,
+		"PerSampleShading": false
+	}
 }
 ```
 
