@@ -106,3 +106,12 @@
     ]
 }
 ```
+
+## Sampler
+```
+{
+    "FilterMode" : "Bilinear", //Options are Nearest and Bilinear
+    "WrapMode" : "Repeat",     //Options are Clamp and Repeat
+    "ColorSpace" : "Linear"    //Options are Linear and Gamma
+}
+```
