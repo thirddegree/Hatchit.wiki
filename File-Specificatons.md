@@ -55,19 +55,19 @@
         {
             "SemanticName": "POSITION",
             "SemanticIndex": 0,
-            "Format": "R32G32B32",
+            "Format": "R32G32B32_FLOAT",
             "Slot": 0,
         }
         {
             "SemanticName": "NORMAL",
             "SemanticIndex": 0,
-            "Format": "R32G32B32",
+            "Format": "R32G32B32_FLOAT",
             "Slot": 0,
         }
         {
             "SemanticName": "COLOR",
             "SemanticIndex": 0,
-            "Format": "R32G32B32A32",
+            "Format": "R32G32B32A32_FLOAT",
             "Slot": 0,
         }
     ]
