@@ -21,9 +21,9 @@
 ## Render Target
 ```
 {
-    "Width": ...,
-    "Height": ...,
-    "Format": "BGRA"
+    "Width": ...,    //Unsigned int (uint32_t); Use 0 to specify that it should match the screen's width
+    "Height": ...,   //Unsigned int (uint32_t); Use 0 to specify that it should match the screen's height
+    "Format": "BGRA" //"BGRA" and "RGBA" available for now
 }
 ```
 
