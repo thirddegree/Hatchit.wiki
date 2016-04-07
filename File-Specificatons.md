@@ -103,6 +103,11 @@
             "Type": "...",
             "Value": "..."
         }
+    ],
+    
+    "Textures" : [
+        "PATH",
+        "PATH"
     ]
 }
 ```
