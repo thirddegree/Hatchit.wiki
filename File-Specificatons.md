@@ -30,6 +30,7 @@
 ## Pipeline
 ```
 {
+    "RenderPass" : "PATH",        //Path to a compatible render pass for this pipeline
     "Shaders": {
         "spv": {
             "Vertex":"raptor_VS.spv",
