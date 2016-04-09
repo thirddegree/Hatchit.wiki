@@ -116,8 +116,28 @@
 ## Sampler
 ```
 {
-    "FilterMode" : "Bilinear", //Options are Nearest and Bilinear
-    "WrapMode" : "Repeat",     //Options are Clamp and Repeat
-    "ColorSpace" : "Linear"    //Options are Linear and Gamma
+    "FilterMode" : {
+        "Mag": "NEAREST",
+        "Min": "NEAREST"
+    }, //Options are NEAREST and BILINEAR
+    "WrapMode" : {
+        "U": "WRAP",
+        "V": "WRAP",
+        "W": "WRAP"
+    },//Options are WRAP, CLAMP, BORDER, MIRROR, and MIRROR_ONCE
+    "MipMode": "LINEAR",  
+    "MipLODBias": 0.0, 
+    "MinLOD": 0.0,
+    "MaxLOD": 0.0,
+    "MaxAnistropy": 8,
+    "CompareOp": "COMPARE_OP_NEVER",     //Options are COMPARE_OP_NEVER, COMPARE_OP_LESS, COMPARE_OP_EQUAL, COMPARE_OP_LESS_EQUAL, COMPARE_OP_GREATER, COMPARE_OP_NOT_EQUAL, COMPARE_OP_GREATER_EQUAL, COMPARE_OP_ALWAYS
+    "BorderColor": "COLOR_OPAQUE_WHITE", //Options are COLOR_OPAQUE_WHITE, COLOR_OPAQUE_BLACK, COLOR_TRANSPARENT_BLACK
+    "ColorSpace" : "LINEAR",             //Options are LINEAR and GAMMA
+     
+    "Immutable": { //Optional
+        "Register": 0,
+        "Space": 0,
+        "Visibility": "VERTEX"    //Options are ALL, VERTEX, FRAGMENT, GEOMETRY, TESS_CONTROL, TESS_EVAL
+    }
 }
 ```
