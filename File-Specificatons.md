@@ -196,11 +196,12 @@ There is only one of these per application. We do not recommend writing one by h
             ]
         },
         {
-            "Type": "CONSTANT",
+            "Type": "CONSTANTS",
             "Visibility": "VERTEX",
             "ShaderRegister": 0,
             "RegisterSpace": 0,
-            "DataType": "MAT4"         //Options are MAT4, FLOAT4, FLOAT3, FLOAT2, FLOAT, DOUBLE and INT
+            "DataType": "MAT4",        //Options are MAT4, FLOAT4, FLOAT3, FLOAT2, FLOAT, DOUBLE and INT
+            "ValueCount": 1
         }
     ]
 }
