@@ -141,3 +141,67 @@
     }
 }
 ```
+## Root Descriptor
+Describes the layout of all data available in any shader at any time. 
+This is an abstraction of the D3D12 Root Layout and the Vulkan Pipeline layout. 
+There is only one of these per application. We do not recommend writing one by hand. 
+```
+{
+    //Immutable samplers; exactly like the previous Sampler file spec
+    "Samplers": [{
+        "Filter": {
+            "Mag": "BILINEAR",
+            "Min": "BILINEAR"
+        },
+        "Address": {
+            "U": "WRAP",
+            "V": "WRAP",
+            "W": "WRAP"
+        },
+
+        "MipLODBias": 0.0,
+        "MinLOD": 0.0,
+        "MaxLOD": 0.0,
+        "MaxAnisotropy": 8,
+        "CompareOp": "COMPARE_OP_NEVER",
+        "BorderColor": "COLOR_OPAQUE_WHITE",
+        "Immutable": {
+            "Register": 0,
+            "Space": 0,
+            "Visibility": "VERTEX"
+        }
+    }],
+    //Only D3D12 flags for now
+    "Flags": [
+        "LAYOUT_ALLOW_INPUT_ASSEMBLER_INPUT_LAYOUT",
+        "LAYOUT_DENY_TESS_CONTROL_SHADER_ROOT_ACCESS",
+        "LAYOUT_DENY_TESS_EVAL_SHADER_ROOT_ACCESS",
+        "LAYOUT_DENY_GEOMETRY_SHADER_ROOT_ACCESS",
+        "LAYOUT_DENY_FRAGMENT_SHADER_ROOT_ACCESS",
+        "LAYOUT_ALLOW_STREAM_OUTPUT"
+    ],
+    "ParameterCount": 2,
+    "Parameters": [
+        {
+            "Type": "TABLE",                     //Options are TABLE, CONSTANT or a data type (CONSTANT_BUFFER, etc)
+            "Visibility": "VERTEX",              //Options are VERTEX, FRAGMENT, GEOMETRY, TESS_CONTROL and TESS_EVAL
+            "RangeCount": 1,
+            "Ranges": [
+                {
+                    "Type": "CONSTANT_BUFFER",   //Options are CONSTANT_BUFFER, SAMPLER, SHADER_RESOURCE and UNORDERED_ACCESS; Cannot be CONSTANT or TABLE
+                    "DescriptorCount": 1,
+                    "BaseRegister": 0,
+                    "RegisterSpace": 0
+                }
+            ]
+        },
+        {
+            "Type": "CONSTANT",
+            "Visibility": "VERTEX",
+            "ShaderRegister": 0,
+            "RegisterSpace": 0,
+            "DataType": "MAT4"         //Options are MAT4, FLOAT4, FLOAT3, FLOAT2, FLOAT, DOUBLE and INT
+        }
+    ]
+}
+```
