@@ -234,6 +234,7 @@ Bad:
 ## File including
  * Whenever possible, prefer forward declarations instead of including the header file.
  * For typedefs and using statements, prefer including the header file over forcing a forward declaration.
+
 Bad:
 ```C++
 //foo.h
@@ -259,7 +260,7 @@ using bar = foo;
 //baz.h
 #include <bar.h>
 struct baz { bar b; };
-'''
+```
 
 * Include all headers that your file needs to function properly.  Do not rely on other headers that also include those dependencies.
 
