@@ -231,6 +231,67 @@ Bad:
  * Use multiple Source files where appropriate (MyClass.hpp, MyClass.cpp, MyClassWindows.cpp, MyClassLinux.cpp)
  * Source files go in `src/` and Headers go in `include/`
 
+## File including
+ * Whenever possible, prefer forward declarations instead of including the header file.
+ * For typedefs and using statements, prefer including the header file over forcing a forward declaration.
+Bad:
+```C++
+//foo.h
+struct foo {};
+
+//bar.h
+using bar = foo;
+
+//baz.h
+struct foo;
+using bar = foo;
+struct baz { bar b; };
+```
+
+Good:
+```C++
+//foo.h
+struct foo {};
+
+//bar.h
+using bar = foo;
+
+//baz.h
+#include <bar.h>
+struct baz { bar b; };
+'''
+
+* Include all headers that your file needs to function properly.  Do not rely on other headers that also include those dependencies.
+
+Bad:
+```C++
+//foo.h
+struct foo {};
+
+//bar.h
+#include <foo.h>
+struct bar { foo f; };
+
+//baz.h
+#include <bar.h>
+struct baz { foo f; bar b; };
+```
+
+Good:
+```C++
+//foo.h
+struct foo {};
+
+//bar.h
+#include <foo.h>
+struct bar { foo f; };
+
+//baz.h
+#include <foo.h>
+#include <bar.h>
+struct baz { foo f; bar b; };
+```
+
 ## Example Header File
 ```C++
 #pragma once
