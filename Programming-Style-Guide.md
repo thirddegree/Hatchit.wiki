@@ -145,6 +145,63 @@ enum class MyEnumClass: char
 };
 ```
 
+#Enums
+
+## Prefer an enum class over typical enums
+```C++
+//Bad
+enum FooEnum
+{
+    ENUM_VALUE_A;
+};
+
+//Good
+enum class BarEnum
+{
+    ENUM_VALUE_B;
+};
+```
+
+## Attempt to nest enums inside the classes that use the enum
+```C++
+class Foo
+{
+    enum class FooType
+    {
+        //Enums
+    };
+
+    //Code that uses enum
+};
+```
+
+* If an enum is used primarily by multiple files, place definition inside separate header file.
+```C++
+//MyEnum.h
+enum class MyEnum
+{
+    //Values
+};
+
+//Foo.cpp
+#include <Foo.h>
+#include<MyEnum.h>
+
+void Foo::DoSomething(MyEnum e)
+{
+    //Do something
+}
+
+//Bar.cpp
+#include<Bar.h>
+#include<MyEnum.h>
+
+void Bar::DoSomethingElse(MyEnum e)
+{
+    //Do something else
+}
+```
+
 # Commenting
 
 ## Don't comment code that is self explanatory
@@ -168,7 +225,8 @@ void RegisterPermission(const char* name, int id)
     //Code
 }
 ```
-## All headers must be documented with Doxygen comments
+## All source files must be documented with Doxygen comments
+ * Exception for headers with no source file, i.e. interfaces.
 
 We really don't want to have to go through the daunting task back tracking through old code to document it. 
 If you're unfamiliar with Doxygen ![check out the manual](http://www.stack.nl/~dimitri/doxygen/manual/index.html)
@@ -226,10 +284,10 @@ Bad:
 # File Organization
 
 ## File Naming and Folder Structure
- * Use .h for headers and .cpp for source files
+ * Use .h for headers, .cpp for source files, and .inl for inline source files
  * Header and Source names should match or at least contain their class name
  * Use multiple Source files where appropriate (MyClass.hpp, MyClass.cpp, MyClassWindows.cpp, MyClassLinux.cpp)
- * Source files go in `src/` and Headers go in `include/`
+ * Source files go in `src/` and Headers go in `include/` and Inline source files go in `src/inline`
 
 ## File including
  * Whenever possible, prefer forward declarations instead of including the header file.
