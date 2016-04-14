@@ -145,62 +145,7 @@ enum class MyEnumClass: char
 };
 ```
 
-#Enums
 
-## Prefer an enum class over typical enums
-```C++
-//Bad
-enum FooEnum
-{
-    ENUM_VALUE_A;
-};
-
-//Good
-enum class BarEnum
-{
-    ENUM_VALUE_B;
-};
-```
-
-## Attempt to nest enums inside the classes that use the enum
-```C++
-class Foo
-{
-    enum class FooType
-    {
-        //Enums
-    };
-
-    //Code that uses enum
-};
-```
-
-* If an enum is used primarily by multiple files, place definition inside separate header file.
-```C++
-//MyEnum.h
-enum class MyEnum
-{
-    //Values
-};
-
-//Foo.cpp
-#include <Foo.h>
-#include<MyEnum.h>
-
-void Foo::DoSomething(MyEnum e)
-{
-    //Do something
-}
-
-//Bar.cpp
-#include<Bar.h>
-#include<MyEnum.h>
-
-void Bar::DoSomethingElse(MyEnum e)
-{
-    //Do something else
-}
-```
 
 # Commenting
 
@@ -446,3 +391,65 @@ MyClass::~MyClass()
 # Licensing
 
 All .h and .cpp files should start with a license notification
+
+#Classes / Structs
+
+## Always initialize all members of a class in each constructor
+* RAII is important!  Make sure we're initializing our members to default or given values.
+
+#Enums
+
+## Prefer an enum class over typical enums
+```C++
+//Bad
+enum FooEnum
+{
+    ENUM_VALUE_A;
+};
+
+//Good
+enum class BarEnum
+{
+    enumValueB;
+};
+```
+
+## Attempt to nest enums inside the classes that use the enum
+```C++
+class Foo
+{
+    enum class FooType
+    {
+        //Enums
+    };
+
+    //Code that uses enum
+};
+```
+
+* If an enum is used primarily by multiple files, place definition inside separate header file.
+```C++
+//MyEnum.h
+enum class MyEnum
+{
+    //Values
+};
+
+//Foo.cpp
+#include <Foo.h>
+#include<MyEnum.h>
+
+void Foo::DoSomething(MyEnum e)
+{
+    //Do something
+}
+
+//Bar.cpp
+#include<Bar.h>
+#include<MyEnum.h>
+
+void Bar::DoSomethingElse(MyEnum e)
+{
+    //Do something else
+}
+```
