@@ -397,6 +397,24 @@ All .h and .cpp files should start with a license notification
 ## Always initialize all members of a class in each constructor
 * RAII is important!  Make sure we're initializing our members to default or given values.
 
+## Prefer initializers over assignments in constructor
+```C++
+//Bad
+Foo::Foo(int a, float b, char c)
+{
+    m_a = a;
+    m_b = b;
+    m_c = c;
+}
+
+//Good
+Bar::Bar(int a, float b, char c) :
+    m_a(a),
+    m_b(b),
+    m_c(c)
+{}
+```
+
 #Enums
 
 ## Prefer an enum class over typical enums
