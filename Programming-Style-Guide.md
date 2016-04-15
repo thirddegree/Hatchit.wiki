@@ -392,6 +392,29 @@ MyClass::~MyClass()
 
 All .h and .cpp files should start with a license notification
 
+#Functions
+
+##Function declarations should never be more than 80 characters wide
+* new-line on every variable if you cannot fit the signature on one line.
+```C++
+//Bad
+int MyFunction(int a, int b, int c, int d, int e, int f, int g, int h, int i, int j ...);
+
+//Also bad
+int MyOtherFunction(int a, int b, int c, int d,
+    int e, int f, int g, int h, int i, int j ...);
+
+//Good
+int MyGoodFunction(
+    int a,
+    int b,
+    int c);
+```
+
+## Use references as parameters when you can't accept nullptr
+* If you don't want to be passed a nullptr, use references over passing pointers to objects.
+* Expect non-const references passed into functions to possibly be modified.
+
 #Classes / Structs
 
 ## Always initialize all members of a class in each constructor
@@ -471,3 +494,24 @@ void Bar::DoSomethingElse(MyEnum e)
     //Do something else
 }
 ```
+
+#Preprocessor
+
+## Indent nested preprocessor statements
+* Indent between the \# key and the actual statement
+```C++
+//Bad
+#if DEBUG
+#if SHOULD_PRINT
+    print();
+#endif
+#endif
+
+//Good
+#if DEBUG
+#    if SHOULD_PRINT
+    print();
+#    endif
+#endif
+```
+
