@@ -21,9 +21,10 @@
 ## Render Target
 ```
 {
-    "Width": ...,    //Unsigned int (uint32_t); Use 0 to specify that it should match the screen's width
-    "Height": ...,   //Unsigned int (uint32_t); Use 0 to specify that it should match the screen's height
-    "Format": "BGRA" //"BGRA" and "RGBA" available for now
+    "Width": ...,               //Unsigned int (uint32_t); Use 0 to specify that it should match the screen's width
+    "Height": ...,              //Unsigned int (uint32_t); Use 0 to specify that it should match the screen's height
+    "Format": "BGRA"            //"BGRA" and "RGBA" available for now
+    "ClearColor": [0, 0, 0, 1]  //Clear color as 4 floats
 }
 ```
 
@@ -52,26 +53,35 @@
     "ShaderVariables": [
         
     ],
-    "InputLayout": [
+    "VertexLayout": [
         {
             "SemanticName": "POSITION",
             "SemanticIndex": 0,
-            "Format": "R32G32B32_FLOAT",
+            "Format": "VECTOR3",
             "Slot": 0,
         }
         {
             "SemanticName": "NORMAL",
-            "SemanticIndex": 0,
-            "Format": "R32G32B32_FLOAT",
+            "SemanticIndex": 1,
+            "Format": "VECTOR3",
             "Slot": 0,
         }
         {
             "SemanticName": "COLOR",
-            "SemanticIndex": 0,
-            "Format": "R32G32B32A32_FLOAT",
+            "SemanticIndex": 2,
+            "Format": "VECTOR4",
             "Slot": 0,
         }
-    ]
+    ], 
+    "InstanceLayout": 
+    [
+        {
+            "SemanticName": "MODELMATRIX",
+            "SemanticIndex": 0,
+            "Format": "MATRIX4",
+            "Slot": 1,
+        }
+    ],
     "RasterState": {
         "PolygonMode": "Solid",
         "CullMode": "Back",
