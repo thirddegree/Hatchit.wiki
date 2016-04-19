@@ -176,6 +176,31 @@ void RegisterPermission(const char* name, int id)
 We really don't want to have to go through the daunting task back tracking through old code to document it. 
 If you're unfamiliar with Doxygen ![check out the manual](http://www.stack.nl/~dimitri/doxygen/manual/index.html)
 
+##Doxygen Examples
+*Class
+```C++
+/**
+\class ClassName
+\ingroup RepoName(i.e. HatchitCore)
+\brief A brief description about the class
+
+A more detailed description about the class, and what its purposes
+are
+**/
+class ClassName {};
+```
+
+*Function
+```C++
+/**
+\fn bool ClassName::Function() const;
+\brief Brief description of function
+
+More detailed description about function, including what it may return
+depending on what conditions.
+**/
+bool ClassName::Function() const { return true; }
+```
 ## Don't put spaces after single line comments
 Bad:
 ```C++
