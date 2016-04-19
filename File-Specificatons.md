@@ -57,19 +57,19 @@
         {
             "SemanticName": "POSITION",
             "SemanticIndex": 0,
-            "Format": "VECTOR3",
+            "Type": "FLOAT3",
             "Slot": 0,
         }
         {
             "SemanticName": "NORMAL",
             "SemanticIndex": 1,
-            "Format": "VECTOR3",
+            "Type": "FLOAT3",
             "Slot": 0,
         }
         {
             "SemanticName": "COLOR",
             "SemanticIndex": 2,
-            "Format": "VECTOR4",
+            "Type": "FLOAT4",
             "Slot": 0,
         }
     ], 
@@ -77,8 +77,8 @@
     [
         {
             "SemanticName": "MODELMATRIX",
-            "SemanticIndex": 0,
-            "Format": "MATRIX4",
+            "SemanticIndex": 3,
+            "Type": "MAT4",
             "Slot": 1,
         }
     ],
