@@ -3,14 +3,13 @@
 ## Render Pass
 ```
 {
-     // List of render texture GUIDs in a SPECIFIC order
-     // i.e. color, normal, etc.
-     // Basically, it has to match the order of the shaders
+     // List of render textures
     "Input": [
-        "PATH",
-        "PATH",
-        "PATH"    
+        {"Path":"PATH", "Set": 0, "Binding": 0},
+        {"Path":"PATH", "Set": 0, "Binding": 1},
+        {"Path":"PATH", "Set": 1, "Binding": 0}    
     ],
+
     "Output": [
         "PATH",
         "PATH"
