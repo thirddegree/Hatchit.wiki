@@ -4,10 +4,11 @@
 ```
 {
      // List of render textures
+     // Order matters in terms of which binding in the set the texture will be a part of
     "Input": [
-        {"Path":"PATH", "Set": 0, "Binding": 0},
-        {"Path":"PATH", "Set": 0, "Binding": 1},
-        {"Path":"PATH", "Set": 1, "Binding": 0}    
+        {"Path":"PATH", "Set": 0},
+        {"Path":"PATH", "Set": 0},
+        {"Path":"PATH", "Set": 1}    
     ],
 
     "Output": [
