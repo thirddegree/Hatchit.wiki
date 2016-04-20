@@ -103,8 +103,8 @@
     // This is the GUID of the parent pipeline
     "Pipeline": "PATH",
 
-    // This is the GUID of the parent pipeline's render pass
-    "RenderPass": "PATH",
+    // The path to the render passes that this material will render to
+    "RenderPasses": ["PATH", "PATH"],
 
     // This should be an array because that way binding order is preserved
     "ShaderVariables": [
