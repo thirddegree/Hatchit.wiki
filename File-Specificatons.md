@@ -24,6 +24,10 @@
     "Height": ...,              //Unsigned int (uint32_t); Use 0 to specify that it should match the screen's height
     "Format": "BGRA"            //"BGRA" and "RGBA" available for now
     "ClearColor": [0, 0, 0, 1]  //Clear color as 4 floats between 0 and 1; use null if you want to use the renderer's clear color (as defined in the ini file)
+    "Blending" : {              //Optional; set to null if you don't want blending on this target
+        "ColorBlendOp": "ADD",  //Options are ADD, SUB, REV_SUB, MIN, MAX, NONE
+        "AlphaBlendOp": "NONE"  //Options are ADD, SUB, REV_SUB, MIN, MAX, NONE
+    }
 }
 ```
 
@@ -84,6 +88,8 @@
     "RasterState": {
         "PolygonMode": "Solid",
         "CullMode": "Back",
+        "TestDepth": true,
+        "WriteDepth": true,
         "FrontCounterClockwise": true,
         "DepthClampEnable": true,
         "DiscardEnable": false,
