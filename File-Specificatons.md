@@ -85,11 +85,13 @@
             "Slot": 1,
         }
     ],
+    "DepthStencilState": {
+        "TestDepth": true,
+        "WriteDepth": true
+    }
     "RasterState": {
         "PolygonMode": "Solid",
         "CullMode": "Back",
-        "TestDepth": true,
-        "WriteDepth": true,
         "FrontCounterClockwise": true,
         "DepthClampEnable": true,
         "DiscardEnable": false,
