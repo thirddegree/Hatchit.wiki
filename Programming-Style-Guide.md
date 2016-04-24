@@ -8,7 +8,7 @@ If you know a Class would never have any methods or be subject to inheritance a 
 Typedefs are frowned upon unless it aids in portability.
 
 ## C++ 11
-It's not the 90s anymore and we prefer it that way. If there is a C++11 semantic that you want to use, feel free so long as it doesn't screw up VS2013 support.
+It's not the 90s anymore and we prefer it that way. If there is a C++11 semantic that you want to use, feel free so long as it doesn't screw up Visual Studio 2015 or GCC (min. 5.0) support.
 
 ## nullptr over NULL
 The only exception to this is with OpenGL function calls that can accept NULL. In that case we prefer to pass 0 rather than NULL due to some platforms that enjoy throwing warnings.
