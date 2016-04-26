@@ -50,20 +50,12 @@
 
 # Stretch Goals
 
-### Controller Input
-
-### Python Bindings
-
-### Text Rendering
-
-### Normal Mapping
-
-### User Interface
-
-### Wireframe Shader
-
-### Particle System
-
-### IMGUI
-
-### VR Support
+Controller Input
+Python Bindings
+Text Rendering
+Normal Mapping
+User Interface
+Wireframe Shader
+Particle System
+IMGUI
+VR Support
