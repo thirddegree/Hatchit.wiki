@@ -3,49 +3,49 @@
 
 ## Graphics
 
-### DirectX matches Vulkan
-### Vulkan matches DirectX
-### Lights 
+DirectX matches Vulkan
+Vulkan matches DirectX
+Lights 
 * Point
 * Spot
 * Directional
-### Shadow Mapping
+Shadow Mapping
 * Saving depth maps as textures
 * Compose depth maps in composition pass 
-### Multiple Cameras
+Multiple Cameras
 * Loading cameras as components
-### Multiple Render Passes
+Multiple Render Passes
 * Multiple geometry rendering passes from different cameras
 * Consuming multiple textures in composition pass
 
 
 ## Physics
 
-### Bounding Boxes
+Bounding Boxes
 * AABB
 * OBB
 * Sphere
-### Raycasting
-### Octree Generation
+Raycasting
+Octree Generation
 
 
 ## Audio
 
-### Loading Sound
-### Playing Sound
-### Sound Configuration
+Loading Sound
+Playing Sound
+Sound Configuration
 * Looping
 * Volume
 * Layers
-### Threaded Sound
+Threaded Sound
 
 
 ## Demo Scene
-### Demonstrates features and capabilities of engine
+Demonstrates features and capabilities of engine
 
 
 ## Performance
-### 60FPS with reasonable scene
+60FPS with reasonable scene
 
 
 # Stretch Goals
