@@ -56,11 +56,21 @@ Demonstrates features and capabilities of engine
 # Stretch Goals
 
 Controller Input
+* Retrieve controller state
+* Input mapping
+
 Python Bindings
+
 Text Rendering
+
 Normal Mapping
+
 User Interface
+
 Wireframe Shader
+
 Particle System
+
 IMGUI
+
 VR Support
