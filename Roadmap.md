@@ -4,7 +4,9 @@
 ## Graphics
 
 DirectX matches Vulkan - Priority 1
+
 Vulkan matches DirectX - Priority 1
+
 Lights  - Priority 1
 * Point
 * Spot
@@ -37,7 +39,9 @@ Octree Generation - Priority 2
 ## Audio
 
 Loading Sound - Priority 2
+
 Playing Sound - Priority 2
+
 Sound Configuration - Priority 3
 * Looping
 * Volume
