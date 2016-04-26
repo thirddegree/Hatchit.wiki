@@ -9,11 +9,14 @@ Lights
 * Point
 * Spot
 * Directional
+
 Shadow Mapping
 * Saving depth maps as textures
 * Compose depth maps in composition pass 
+
 Multiple Cameras
 * Loading cameras as components
+
 Multiple Render Passes
 * Multiple geometry rendering passes from different cameras
 * Consuming multiple textures in composition pass
@@ -25,6 +28,7 @@ Bounding Boxes
 * AABB
 * OBB
 * Sphere
+
 Raycasting
 Octree Generation
 
@@ -37,6 +41,7 @@ Sound Configuration
 * Looping
 * Volume
 * Layers
+
 Threaded Sound
 
 
