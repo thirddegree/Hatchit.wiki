@@ -1,5 +1,6 @@
 # Roadmap
 
+
 ## Graphics
 
 ### DirectX matches Vulkan
@@ -17,6 +18,7 @@
 * Multiple geometry rendering passes from different cameras
 * Consuming multiple textures in composition pass
 
+
 ## Physics
 
 ### Bounding Boxes
@@ -25,6 +27,7 @@
 * Sphere
 ### Raycasting
 ### Octree Generation
+
 
 ## Audio
 
@@ -36,8 +39,31 @@
 * Layers
 ### Threaded Sound
 
+
 ## Demo Scene
 ### Demonstrates features and capabilities of engine
 
+
 ## Performance
 ### 60FPS with reasonable scene
+
+
+# Stretch Goals
+
+### Controller Input
+
+### Python Bindings
+
+### Text Rendering
+
+### Normal Mapping
+
+### User Interface
+
+### Wireframe Shader
+
+### Particle System
+
+### IMGUI
+
+### VR Support
