@@ -114,18 +114,26 @@
     // The path to the render passes that this material will render to
     "RenderPasses": ["PATH", "PATH"],
 
-    // This should be an array because that way binding order is preserved
-    "ShaderVariables": [
-        {
-            "Name": "...",
-            "Type": "...",
-            "Value": "..."
-        }
-    ],
-    
+    "ShaderVariables": {
+        "Vars": [{
+            "Name": "DistortionMatrix",
+            "Type": "MAT4",
+            "Value" : [1, 0, 0, 0,
+                       0, 1, 0, 0,
+                       0, 0, 1, 0,
+                       0, 0, 0, 1]
+        },{
+            "Name": "Offset"
+            "Type": "FLOAT4",
+            "Value" : [0, 1, 2, 3]
+        }],
+            "Set": 0,
+            "Binding" : 0
+    },
+
     "Textures" : [
-        "PATH",
-        "PATH"
+        {"Path": "PATH", "Set": 0, "Binding": 0},
+        {"Path": "PATH", "Set": 1, "Binding": 1}
     ]
 }
 ```
