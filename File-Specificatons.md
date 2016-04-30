@@ -3,6 +3,10 @@
 ## Render Pass
 ```
 {
+    //The layout of this pass's possible shader resources
+    //Passes with the same layout are considered "Compatible"
+    "RootLayout": "MyRootLayout.json",
+
      // List of render textures
     "Input": [
         {"Path":"PATH", "Set": 0, "Binding": 0},
