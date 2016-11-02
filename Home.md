@@ -19,4 +19,3 @@ Hatchit is truly a project created for and by the community and I hope you join 
 
 **Gitter:** https://gitter.im/thirddegree/Hatchit
 
-**Trello:** https://trello.com/b/JhPGW7qe
