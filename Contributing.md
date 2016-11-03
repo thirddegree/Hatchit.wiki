@@ -22,3 +22,9 @@ As a developer on Hatchit, the first necessary tools you will need are a Windows
 
    **Optional:** 
    * CLion IDE (works well with CMake build system)
+
+## III. Submitting Pull Requests
+
+Currently, all development on Hatchit and its submodules is done on the **dev** branches. The **master** branch is reserved for official releases.
+
+Please develop from the latest **dev** branch commits and submit pull-requests to the **dev** branch unless there is a specific reason not to.
